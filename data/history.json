@@ -204,10 +204,11 @@
       "- Fuses and Circuit Breakers: The Guardians of Your Circuits (2026-11-28) (2026-11-28)",
       "- The Piezoelectric Transducer \u2013 Converting Pressure into Electricity (and Vice Versa) (2026-12-05)",
       "- The Thermocouple \u2013 Measuring the Extremes of Temperature (2026-12-12)",
-      "- The Supercapacitor \u2013 The Ultra-Dense Energy Sponge (2026-12-19)"
+      "- The Supercapacitor \u2013 The Ultra-Dense Energy Sponge (2026-12-19)",
+      "- The Darlington Pair \u2013 The Ultra-Amplifier (2026-12-26)"
     ],
     "created_at": "2026-07-01T10:06:13.149677",
-    "updated_at": "2026-12-19T17:59:41.842638",
+    "updated_at": "2026-12-26T19:44:02.038224",
     "migrated_from": "electricity_history.txt",
     "entry_count": 16
   },
