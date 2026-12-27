@@ -99,7 +99,7 @@ class CanadaLawNewsGenerator(BaseGenerator):
     def _request(self, url):
         response = requests.get(
             url,
-            headers={"User-Agent": "info_invest legal newsletter (contact: repo owner)"},
+            headers={"User-Agent": "auto-newsletters legal newsletter (contact: repo owner)"},
             timeout=10,
         )
         response.raise_for_status()
