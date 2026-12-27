@@ -1,0 +1,53 @@
+name: Daily Uncommon Words
+on:
+  # Started by newsletter_scheduler.yml; the sending time is in scheduler.py.
+  workflow_dispatch:
+
+jobs:
+  words:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout Repo
+        uses: actions/checkout@v7.0.1
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@v10.4.2
+        with:
+          enable-cache: true
+
+      - name: Install dependencies (exact versions from uv.lock)
+        run: uv sync --locked
+
+      - name: Generate uncommon words
+        uses: nick-fields/retry@v4.0.0
+        with:
+          timeout_minutes: 5
+          max_attempts: 3
+          command: uv run --locked python cli.py words
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GOOGLE_GENAI_API_VERSION: v1beta
+
+      - name: Commit History
+        uses: stefanzweifel/git-auto-commit-action@v7.3.1
+        with:
+          commit_message: "Update History"
+          file_pattern: 'data/history.json'
+
+      - name: Show the report in the run summary
+        run: cat words.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Send Email
+        uses: dawidd6/action-send-mail@v24
+        with:
+          server_address: smtp.gmail.com
+          server_port: 465
+          username: ${{ secrets.EMAIL_USERNAME }}
+          password: ${{ secrets.EMAIL_PASSWORD }}
+          subject: "📖 Uncommon Words of the Day"
+          to: ${{ secrets.EMAIL_USERNAME }}
+          from: "Gemini Word Coach <${{ secrets.EMAIL_USERNAME }}>"
+          convert_markdown: true
+          html_body: file://words.md

@@ -81,6 +81,12 @@ workflows:
         - 'dawidd6/action-send-mail@v24'
         - 'nick-fields/retry@v4.0.0'
         - 'stefanzweifel/git-auto-commit-action@v7.3.1'
+    '.github/workflows/words.yml':
+        - 'actions/checkout@v7.0.1'
+        - 'astral-sh/setup-uv@v10.4.2'
+        - 'dawidd6/action-send-mail@v24'
+        - 'nick-fields/retry@v4.0.0'
+        - 'stefanzweifel/git-auto-commit-action@v7.3.1'
 dependencies:
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'

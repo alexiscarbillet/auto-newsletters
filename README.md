@@ -27,6 +27,7 @@ The CLI exposes these generator names:
 - `bash`
 - `python`
 - `linux`
+- `words`
 - `canada_news`
 - `canada_law_news`
 - `cve_alerts`
@@ -53,7 +54,8 @@ info_invest/
 │   ├── linux.py
 │   ├── network.py
 │   ├── python.py
-│   └── sql.py
+│   ├── sql.py
+│   └── words.py
 ├── data/
 │   └── history.json           # persisted topic history
 ├── tests/                     # unittest coverage for key generators
@@ -149,6 +151,7 @@ These Markdown files are git-ignored. In GitHub Actions they stay inside the run
 | Time (Toronto) | Newsletter |
 | --- | --- |
 | 7:30 | Canada news (daily) |
+| 8:00 | Uncommon words: one English, one French, one Spanish (daily) |
 | 10:00 | Critical CVE alerts (daily, only when there are any) |
 | 12:30 | Cloud (Mon), Network (Tue), CNCF (Wed), AI (Thu), Hardware (Fri), Electricity (Sat), Linux (Sun) |
 | 14:30 | Canada and Quebec law (2nd of the month) |
