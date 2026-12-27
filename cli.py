@@ -15,6 +15,7 @@ Usage:
     python cli.py bash              # Generate Bash tips
     python cli.py python            # Generate Python tips
     python cli.py linux             # Generate Linux tips
+    python cli.py words             # Generate uncommon English, French and Spanish words
     python cli.py cve_alerts        # Check and alert for new critical CVEs in the homelab stack
     python cli.py all               # Run all generators sequentially
 """
@@ -32,6 +33,7 @@ from generators import (
     generate_bash,
     generate_python,
     generate_linux,
+    generate_words,
     generate_canada_news,
     generate_canada_law_news,
     generate_cve_alerts,
@@ -49,6 +51,7 @@ GENERATORS = {
     "bash": generate_bash,
     "python": generate_python,
     "linux": generate_linux,
+    "words": generate_words,
     "canada_news": generate_canada_news,
     "canada_law_news": generate_canada_law_news,
     "cve_alerts": generate_cve_alerts,
@@ -71,7 +74,7 @@ Examples:
     parser.add_argument(
         "generators",
         nargs="+",
-        help="Generator(s) to run: ai, architecture, cloud, cncf, electricity, hardware, network, sql, bash, python, linux, canada_news, canada_law_news, cve_alerts, or 'all'",
+        help="Generator(s) to run: ai, architecture, cloud, cncf, electricity, hardware, network, sql, bash, python, linux, words, canada_news, canada_law_news, cve_alerts, or 'all'",
     )
     
     args = parser.parse_args()

@@ -52,6 +52,7 @@ class Newsletter:
 
 NEWSLETTERS = [
     Newsletter("canada_news.yml", clock(7, 30)),
+    Newsletter("words.yml", clock(8, 0)),
     Newsletter("cve_alerts.yml", clock(10, 0)),
     Newsletter("cloud_news.yml", clock(12, 30), weekday=MON),
     Newsletter("sql_tips.yml", clock(16, 30), weekday=MON),

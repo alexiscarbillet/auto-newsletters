@@ -13,6 +13,7 @@ from .sql import generate_sql
 from .bash import generate_bash
 from .python import generate_python
 from .linux import generate_linux
+from .words import generate_words
 from .canada_news import generate_canada_news
 from .canada_law_news import generate_canada_law_news
 from .cve_alerts import generate_cve_alerts
@@ -28,6 +29,7 @@ __all__ = [
     "generate_bash",
     "generate_python",
     "generate_linux",
+    "generate_words",
     "generate_canada_news",
     "generate_canada_law_news",
     "generate_cve_alerts",
