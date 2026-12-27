@@ -1,5 +1,5 @@
 """
-Consolidated generator modules for info_invest.
+Consolidated generator modules for auto-newsletters.
 Each generator module handles a specific topic.
 """
 

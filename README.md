@@ -1,4 +1,4 @@
-# info_invest
+# auto-newsletters
 
 A Python-based content generation and monitoring toolkit for producing AI-assisted research briefings, market/technology summaries, and alert reports from live feeds and trusted sources.
 
@@ -36,7 +36,7 @@ The CLI exposes these generator names:
 ## Repository layout
 
 ```text
-info_invest/
+auto-newsletters/
 ├── cli.py                     # main command-line entry point
 ├── generators/                # topic-specific generator modules
 │   ├── __init__.py
@@ -76,7 +76,7 @@ info_invest/
 
 ```bash
 git clone <repo-url>
-cd info_invest
+cd auto-newsletters
 ```
 
 2. Install the locked dependencies (creates `.venv`):

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Main CLI entry point for info_invest generators.
+Main CLI entry point for auto-newsletters generators.
 Consolidates all generator scripts into a single unified interface.
 
 Usage:
@@ -61,7 +61,7 @@ GENERATORS = {
 def main():
     """Main CLI interface."""
     parser = argparse.ArgumentParser(
-        description="Generate info_invest reports and newsletters",
+        description="Generate reports and newsletters",
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog="""
 Examples:
