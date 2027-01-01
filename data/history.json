@@ -248,10 +248,11 @@
       "- **PCIe 7.0 \"Ultra-Link\" Motherboards (2026 Edition)** (2026-12-04)",
       "- **DirectStorage 3.0 \"GPU-Native\" SSDs (2026 Edition)** (2026-12-12)",
       "- 3D V-Cache Gen 3 (Stacked SRAM Cache) (2026-12-18)",
-      "- 3D V-Cache Gen 3 (Stacked SRAM Cache) (2026-12-25)"
+      "- 3D V-Cache Gen 3 (Stacked SRAM Cache) (2026-12-25)",
+      "- 3D V-Cache Gen 3 (Stacked SRAM Cache) (2027-01-01)"
     ],
     "created_at": "2026-07-01T10:06:13.151752",
-    "updated_at": "2026-12-25T21:38:15.574312",
+    "updated_at": "2027-01-01T21:00:24.711865",
     "migrated_from": "hardware_history.txt",
     "entry_count": 13
   },
