@@ -208,10 +208,11 @@
       "- The Piezoelectric Transducer \u2013 Converting Pressure into Electricity (and Vice Versa) (2026-12-05)",
       "- The Thermocouple \u2013 Measuring the Extremes of Temperature (2026-12-12)",
       "- The Supercapacitor \u2013 The Ultra-Dense Energy Sponge (2026-12-19)",
-      "- The Darlington Pair \u2013 The Ultra-Amplifier (2026-12-26)"
+      "- The Darlington Pair \u2013 The Ultra-Amplifier (2026-12-26)",
+      "- The Schmitt Trigger \u2013 The Circuit's Clean-Up Crew (2027-01-02)"
     ],
     "created_at": "2026-07-01T10:06:13.149677",
-    "updated_at": "2026-12-26T19:44:02.038224",
+    "updated_at": "2027-01-02T21:12:55.422847",
     "migrated_from": "electricity_history.txt",
     "entry_count": 16
   },
